@@ -1,0 +1,40 @@
+{
+ "total": 310230928,
+ "sha256": "a86244c156051277fe8013da2ba003802df81fb325060a322f2a0d1780ea73b5",
+ "parts": [
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-00",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-01",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-02",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-03",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-04",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-05",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-06",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-07",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-08",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-09",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-10",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-11",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-12",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-13",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-14",
+  "https://cdn.jsdelivr.net/gh/mhra2838-png/nox-linux-images@main/mirror/part-15"
+ ],
+ "sizes": [
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  20000000,
+  10230928
+ ]
+}
